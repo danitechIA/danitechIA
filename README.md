@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://danitechia.vercel.app"><img src="https://img.shields.io/badge/Portafolio-danitechia.vercel.app-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"></a>
   <a href="https://www.linkedin.com/in/daniel-dans-864aa53a7"><img src="https://img.shields.io/badge/LinkedIn-Daniel%20Dans-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:ddctrabajocontacto@gmail.com"><img src="https://img.shields.io/badge/Email-Escríbeme-22D3EE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ddctrabajocontacto@gmail.com&amp;su=Contacto%20desde%20GitHub"><img src="https://img.shields.io/badge/Gmail-Escríbeme-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
   <a href="https://danitechia.github.io/irokai-web/"><img src="https://img.shields.io/badge/Irokai-色界-F43F5E?style=for-the-badge&logo=linux&logoColor=white" alt="Irokai"></a>
 </p>
 
@@ -16,13 +16,13 @@
 - 🧠 Construyo **aplicaciones con IA, automatizaciones y webs** que funcionan **en producción 24/7**, no solo en demos.
 - 🎨 Hago **webs con animación cinematográfica** y webs para **clientes reales**, como [Estética Carme Cots](https://esteticacarmecots.com).
 - 🐧 Administro mi propio **VPS Linux** (Docker, systemd, backups, SSL) y uso **CachyOS + Hyprland** a diario.
-- 🛠️ Ahora mismo: **[Irokai 色界](https://danitechia.github.io/irokai-web/)**, una personalización para Linux donde cada fondo de pantalla genera su propia estética.
+- 🛠️ Ahora mismo: **[Irokai 色界](https://github.com/danitechIA/irokai)**, un escritorio Linux de cristal para Hyprland hecho con Quickshell (QML): pones un fondo y todo se viste a juego. Gratis y de código libre (GPL-3.0).
 - 🌍 Barcelona · Abierto a colaboraciones y proyectos.
 
 ### 🚀 Proyectos destacados
 
 <p align="center">
-  <a href="https://danitechia.github.io/irokai-web/"><img src="assets/card-irokai.svg" width="49%" alt="Irokai"></a>
+  <a href="https://github.com/danitechIA/irokai"><img src="assets/card-irokai.svg" width="49%" alt="Irokai"></a>
   <a href="https://github.com/danitechIA/estetica-carme-cots"><img src="assets/card-carme.svg" width="49%" alt="Estética Carme Cots"></a>
   <a href="https://github.com/danitechIA/akane-3d"><img src="assets/card-akane.svg" width="49%" alt="AKANE"></a>
   <a href="https://github.com/danitechIA/TIKTOKAI"><img src="assets/card-tiktokai.svg" width="49%" alt="TikTokAI"></a>
@@ -46,7 +46,7 @@
 | **Frontend** | React · Vite · GSAP · JavaScript · HTML / CSS |
 | **IA y automatización** | LLMs (Groq, Gemini, OpenAI) · Whisper · n8n · Prompt engineering · agentes de código |
 | **Infraestructura** | Linux / VPS · Docker · systemd · MySQL · PostgreSQL · CI/CD (Vercel, GitHub Actions) |
-| **Escritorio y Linux** | Tauri 2 · Hyprland · Lua · Bash · ffmpeg |
+| **Escritorio y Linux** | Quickshell (QML / Qt) · Hyprland · Tauri 2 · Lua · Bash · ffmpeg |
 
 ### 📈 Actividad
 
@@ -64,5 +64,5 @@
 | 🤖 | **Google Prompting Essentials**, especialización (4 cursos) | Google · Coursera |
 
 <p align="center">
-  <sub>Hecho con café, Linux y muchas horas · ¿Hablamos? <a href="mailto:ddctrabajocontacto@gmail.com">ddctrabajocontacto@gmail.com</a></sub>
+  <sub>Hecho con café, Linux y muchas horas · ¿Hablamos? <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ddctrabajocontacto@gmail.com&amp;su=Contacto%20desde%20GitHub">ddctrabajocontacto@gmail.com</a></sub>
 </p>

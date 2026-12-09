@@ -85,9 +85,9 @@ PROYECTOS = {
     "akane": dict(nombre="AKANE 茜", estado="Prototipo · animaciones cinematográficas", color="#DC2626",
                   desc=["Entrada 3D por scroll: la cámara atraviesa", "el pórtico de un templo. Sin librerías."],
                   chips=["HTML", "CSS", "JavaScript", "Vercel"], icono="茜"),
-    "irokai": dict(nombre="Irokai 色界", estado="Producto · en venta pronto", color=R,
-                   desc=["Personalización para Linux: cada fondo de pantalla", "genera su propia estética y lo viste todo a juego."],
-                   chips=["Bash", "Python", "Lua", "Hyprland"], icono="色"),
+    "irokai": dict(nombre="Irokai 色界", estado="Código libre · GPL-3.0", color=R,
+                   desc=["Escritorio Linux de cristal para Hyprland: pones", "un fondo y todo el escritorio se viste a juego."],
+                   chips=["Quickshell", "QML", "Lua", "Hyprland"], icono="色"),
     "tiktokai": dict(nombre="TikTokAI", estado="Editor web con IA", color=V,
                      desc=["Subtítulos karaoke palabra a palabra con Whisper", "y un editor con timeline estilo CapCut."],
                      chips=["FastAPI", "Groq Whisper", "ffmpeg", "JS"], icono="▶"),
@@ -160,7 +160,7 @@ if __name__ == "__main__":
     SUB = {"carme": "Web de un centro de estética en Barcelona", "akane": "Prototipo de animaciones cinematográficas por scroll",
            "tiktokai": "Subtítulos karaoke con IA para vídeo vertical", "skill": "Skills para agentes de código IA, sin terminal",
            "tikets": "Tickets y facturas a datos con IA y n8n", "portafolio": "React · Vite · GSAP · bilingüe",
-           "littlelemon": "Django REST Framework · MySQL · tests", "irokai": "Una estética para cada fondo"}
+           "littlelemon": "Django REST Framework · MySQL · tests", "irokai": "Escritorio Linux de cristal · código libre"}
     for p, s in SUB.items():
         open(f"{AQUI}/header-{p}.svg", "w", encoding="utf-8").write(cabecera(p, s))
     esc = subprocess.run(["xdg-user-dir", "DESKTOP"], capture_output=True, text=True).stdout.strip() or os.path.expanduser("~/Escritorio")
